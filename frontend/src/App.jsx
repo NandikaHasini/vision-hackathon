@@ -14,6 +14,7 @@ import EmergencyBooking from './pages/EmergencyBooking';
 import Notifications from './pages/Notifications';
 import Settings from './pages/Settings';
 import Profile from './pages/Profile';
+import MedAI from './pages/MedAI';
 
 // Patient Pages
 import PatientDashboard from './pages/patient/PatientDashboard';
@@ -80,6 +81,7 @@ export default function App() {
             <Route path="notifications" element={<Notifications />} />
             <Route path="settings" element={<Settings />} />
             <Route path="profile" element={<Profile />} />
+            <Route path="medai" element={<MedAI />} />
           </Route>
 
           {/* Doctor Routes */}
@@ -96,6 +98,7 @@ export default function App() {
             <Route path="notifications" element={<Notifications />} />
             <Route path="settings" element={<Settings />} />
             <Route path="profile" element={<Profile />} />
+            <Route path="medai" element={<MedAI />} />
           </Route>
 
           {/* Admin Routes */}

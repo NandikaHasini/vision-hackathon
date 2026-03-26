@@ -116,6 +116,15 @@ export default function LandingPage() {
                     <a href="/disaster.html" target="_blank" className="btn btn-sm" style={{ background: '#e63946', color: 'white', border: 'none', fontWeight: 700, display: 'flex', alignItems: 'center', gap: '6px', animation: 'pulse 2s infinite' }}>
                         <span style={{ fontSize: '14px' }}>🚨 Accident Zone</span>
                     </a>
+                    <a href="http://localhost:5001" target="_blank" className="btn btn-sm" style={{ 
+                        background: 'linear-gradient(135deg, #6366f1, #8b5cf6)', 
+                        color: 'white', 
+                        border: 'none', 
+                        fontWeight: 700,
+                        marginLeft: '8px'
+                    }}>
+                        MedAI
+                    </a>
                     <Link to="/login" className="btn btn-outline btn-sm">Sign In</Link>
                     <Link to="/register" className="btn btn-primary btn-sm">Get Started</Link>
                 </div>

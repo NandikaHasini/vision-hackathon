@@ -9,6 +9,7 @@ import {
 const NAV_CONFIG = {
     patient: [
         { label: 'Dashboard', icon: LayoutDashboard, path: '/patient' },
+        { label: 'MedAI Assistant', icon: Heart, path: '/patient/medai' },
         { label: 'Book OPD', icon: Calendar, path: '/patient/book-opd' },
         { label: 'My Queue', icon: Activity, path: '/patient/queue' },
         { label: 'Beds & Rooms', icon: Bed, path: '/patient/beds' },
@@ -19,6 +20,7 @@ const NAV_CONFIG = {
     ],
     doctor: [
         { label: 'Dashboard', icon: LayoutDashboard, path: '/doctor' },
+        { label: 'MedAI Assistant', icon: Heart, path: '/doctor/medai' },
         { label: 'Patient Queue', icon: ClipboardList, path: '/doctor/queue' },
         { label: 'Consultation', icon: Stethoscope, path: '/doctor/consultation' },
         { label: 'My Patients', icon: UserCheck, path: '/doctor/patients' },
